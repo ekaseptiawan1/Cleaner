@@ -15,3 +15,7 @@ Pemeriksaan jaringan tidak memperkuat sinyal radio, mengubah kualitas jaringan o
 5. APK debug akan tersedia di app/build/outputs/apk/debug/app-debug.apk.
 
 Persyaratan: Android 8.0 (API 26) atau lebih baru.
+
+
+## Build otomatis
+Setiap push ke branch `main` menjalankan GitHub Actions untuk membangun APK debug dan mengunggahnya sebagai artifact bernama `Android-Booster-Cleaner-debug`.
